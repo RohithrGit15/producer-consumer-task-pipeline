@@ -1,0 +1,4 @@
+build/
+*.o
+pipeline
+queue_test
