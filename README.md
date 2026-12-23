@@ -28,19 +28,6 @@ make
 ctest
 ./pipeline                 # defaults: 2 producers, 5000 tasks each, capacity 64
 ./pipeline 2 5000 64 20000 # producers, tasks per producer, capacity, work size
-```
-
-## Results
-
-Machine: (CPU, cores, OS)
-
-| Consumers | Time (s) | Tasks/s | Speedup | Efficiency | Avg (ms) | P95 (ms) | Max (ms) |
-|---|---|---|---|---|---|---|---|
-| serial | | | 1.00 | - | | | |
-| 1 | | | | | | | |
-| 2 | | | | | | | |
-| 4 | | | | | | | |
-| 8 | | | | | | | |
 
 ## Notes
 
